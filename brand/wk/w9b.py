@@ -66,7 +66,7 @@ def notif(e,t,s,tm):
     return f'<div style="background:rgba(255,255,255,.92);color:#1b2440;border-radius:36px;padding:30px 34px;display:flex;gap:26px;align-items:center;text-align:right;box-shadow:0 16px 40px rgba(0,0,0,.35)"><div style="flex:none;width:100px;height:100px;border-radius:24px;background:#0b1630;display:grid;place-items:center;font-size:56px">{e}</div><div style="flex:1"><div style="display:flex;justify-content:space-between"><div style="font-size:30px;font-weight:800;color:#6a7593">تذكير</div><div style="font-size:26px;color:#8a93ab">{tm}</div></div><div style="font-size:46px;font-weight:900;margin-top:4px">{t}</div><div style="font-size:34px;font-weight:700;color:#3a4566">{s}</div></div></div>'
 sflow('s23_2030','''
 <div style="font-size:66px;font-weight:900;line-height:1.35">عندك <span class="gold">3 تنبيهات</span> 🔔</div>
-'''+notif('🎁','14 يوم مجانًا','جرّب الأول… وبعدين قرّر','دلوقتي')+notif('🗓️','شهري: 200 ج','لو بتحب تمشي شهر بشهر','دلوقتي')+notif('🗓️','سنوي: 2000 ج','السنة كلها مرة واحدة','دلوقتي'),gap=40)
+'''+notif('🎁','14 يوم مجانًا','جرّب الأول… وبعدين قرّر','دلوقتي')+notif('💳','شهري: 200 ج','لو بتحب تمشي شهر بشهر','دلوقتي')+notif('🗓️','سنوي: 2000 ج','السنة كلها مرة واحدة','دلوقتي'),gap=40)
 add(date=D,time='20:30',kind='story',media=['s23_2030.png'],idea='قصة أسعار بشكل إشعارات موبايل: 14 يوم مجانًا · شهري 200 ج · سنوي 2000 ج')
 
 # ======================= THU 2026-12-24 =======================
